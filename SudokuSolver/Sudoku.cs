@@ -44,6 +44,10 @@
 					Set(result.Row, result.Column, result.Value);
 
 					appliedMoves.Add(result);
+
+					Console.WriteLine();
+					result.Print();
+					PrintSchema();
 				}
 			}
 			while (results != null && results.Count() > 0);
